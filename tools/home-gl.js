@@ -32,7 +32,7 @@
   var pts = new THREE.Points(pg, pm); pts.frustumCulled = false; scene.add(pts);
   // kalit kadrlar: s = hero*0.18 + hikoya*0.82
   var KF = [
-    { s: 0, ry: 0, x: 0, y: -2.2, z: -4.4, sc: 1, ra: 1, cz: 9.6, cy: .6, la: 0, ls: .7, lx: 0, ly: -1, lr: -.4 },
+    { s: 0, ry: 0, x: 0, y: -2.75, z: -4.6, sc: 1, ra: .9, cz: 9.6, cy: .6, la: 0, ls: .7, lx: 0, ly: -1, lr: -.4 },
     { s: .18, ry: .55, x: 0, y: -1.6, z: -3.8, sc: 1, ra: 1, cz: 9, cy: .4, la: 0, ls: .7, lx: 0, ly: -1, lr: -.4 },
     { s: .385, ry: 1.9, x: 2.9, y: -.1, z: -2.8, sc: 1.02, ra: 1, cz: 8.4, cy: 0, la: 0, ls: .7, lx: 0, ly: -1, lr: -.4 },
     { s: .59, ry: 3.45, x: 2.9, y: .15, z: -2, sc: 1, ra: 1, cz: 8.9, cy: .5, la: 0, ls: .75, lx: 0, ly: -1, lr: -.4 },
